@@ -56,7 +56,9 @@ I'm a full-stack web developer who mainly works with HTML, JavaScript, and CSS, 
 
 <img src="https://skillicons.dev/icons?i=rust" height="16" align="top" /> &nbsp;**[astra-shell](https://github.com/astra-shell/astra-shell)** — A custom terminal shell for macOS built in Rust
 
-<img src="https://skillicons.dev/icons?i=linux" height="16" align="top" /> &nbsp;**[Dotfiles](https://github.com/SYOP200/Dotfiles)** — my system configurations for macOS and Arch Linux
+<img src="https://skillicons.dev/icons?i=python" height="16" align="top" /> &nbsp;**[Buck](https://github.com/SYOP200/buck)** — A local-first CLI/TUI and model gateway for running AI backends and opt-in plugins/tools called antlers across desktop platforms.
+
+<img src="https://skillicons.dev/icons?i=linux" height="16" align="top" /> &nbsp;**[Dotfiles](https://github.com/SYOP200/Dotfiles)** — My system configurations for macOS and Arch Linux
 
 <br>
 
